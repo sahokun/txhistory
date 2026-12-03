@@ -2,7 +2,7 @@
 # 開発環境
 flake8==7.5.0
 debugpy==1.8.22
-pipdeptree==4.2.14
+pipdeptree==4.2.16
 pytest
 
 openpyxl==3.1.5
